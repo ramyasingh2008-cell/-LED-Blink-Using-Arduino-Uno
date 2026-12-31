@@ -25,8 +25,6 @@ To make an LED turn on and off every second using an Arduino Uno, and to learn t
 
 The LED blinks: 1 second on, 1 second off.
 
-![LED blink circuit](images/result.jpg)
-
 # 5. Conclusion
 
 This project showed how to use `pinMode()`, `digitalWrite()` and `delay()`, why an LED needs a resistor, and how to test hardware separately from code.
