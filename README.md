@@ -16,23 +16,6 @@ To make an LED turn on and off every second using an Arduino Uno, and to learn t
 2. **Project setup:** Created a new PlatformIO project with Board **Arduino Uno** and Framework **Arduino**.
 3. **Code:** Wrote this in `src/main.cpp`:
 
-```cpp
-#include <Arduino.h>
-
-const int LED_PIN = 8;
-
-void setup() {
-  pinMode(LED_PIN, OUTPUT);
-}
-
-void loop() {
-  digitalWrite(LED_PIN, HIGH);
-  delay(1000);
-  digitalWrite(LED_PIN, LOW);
-  delay(1000);
-}
-```
-
 4. **Upload:** Connected the board by USB and clicked Upload.
 5. **Troubleshooting:**
    - The build failed at first because the code was inside an ESP32 (ESP-IDF) project. A new Arduino Uno project fixed this.
