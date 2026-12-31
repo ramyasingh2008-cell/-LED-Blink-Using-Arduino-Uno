@@ -1,0 +1,4 @@
+The led has 2 legs, one '+' (longer one) and '-' (shorter one), we will connect the '+' to port 8 in order to give it voltage around 5v and '-' will be grounded in order to complete the circuit.
+Its also the 0v point. Current flows because of potential difference so when port 8 is low it also have 0v, so bothe are  at 0v therefore no potential difference, the no current will flow and led
+will not glow. With the code we instruct/control the port 8 voltage. At one second difference we alter its voltage value, making led on for 1 second and off for the other second. The 5v is supplied 
+to port 8 through A to B USB cable which also help us to upload our program in arduino uno.
