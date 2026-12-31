@@ -1,0 +1,13 @@
+#include <Arduino.h>
+const int LED_PIN = 8;
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);     // pin 8 sends power out
+}
+
+void loop() {
+  digitalWrite(LED_PIN, HIGH);  // LED on
+  delay(1000);                  // wait 1 second
+  digitalWrite(LED_PIN, LOW);   // LED off
+  delay(1000);
+}
